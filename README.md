@@ -12,7 +12,7 @@ Models for the later steps (Lease, Payment, MaintenanceTicket, Amenity, Booking,
 ## Prerequisites
 
 - Node.js 18+
-- MongoDB running locally, or a free MongoDB Atlas cluster
+- MongoDB running locally, or a free MongoDB Atlas 
 
 ## 1. Backend setup
 
